@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">✓</div>
+            <span>TaskFlow</span>
+        </div>
+
+        <p class="menu-label">WORKSPACE</p>
+
+        <div class="menu-item active">
+            <span>▦</span> My Tasks
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="profile-icon">T</div>
+            <div>
+                <strong>My Workspace</strong>
+                <small>Personal task board</small>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="breadcrumb">WORKSPACE / TASKS</p>
+                <h1>My Tasks</h1>
+                <p class="subtitle">Organize your work. Stay productive.</p>
+            </div>
+            <div class="date-label" id="todayDate"></div>
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">▦</div>
+                <p>Total Tasks</p>
+                <h2 id="totalTasks">0</h2>
+                <small>All your tasks</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">◷</div>
+                <p>Pending</p>
+                <h2 id="pendingTasks">0</h2>
+                <small>Waiting to be done</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <p>Completed</p>
+                <h2 id="completedTasks">0</h2>
+                <small>Successfully finished</small>
+            </div>
+
+        </section>
+
+        <section class="task-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Your task list</h2>
+                    <p>Manage everything you need to get done.</p>
+                </div>
+                <span class="task-count" id="taskCount">0 tasks</span>
+            </div>
+
+            <form id="taskForm" class="add-task-form">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done today?"
+                    maxlength="150"
+                    autocomplete="off"
+                >
+                <button type="submit" id="addButton">+ Add Task</button>
+            </form>
+
+            <p id="message" class="message" role="alert"></p>
+
+            <div class="list-header">
+                <span>YOUR TASKS</span>
+                <span>STATUS / ACTION</span>
+            </div>
+
+            <div id="taskList" class="task-list">
+                <div class="loading">Loading your tasks...</div>
+            </div>
+
+            <div class="footer-note">
+                <span>✦</span> Small steps every day lead to big results.
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
